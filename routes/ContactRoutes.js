@@ -1,5 +1,5 @@
 const express = require('express');
-const { fetchContacts, createContacts, updateContacts, deleteContacts } = require('../controller/ContactController');
+const { fetchContacts, createContacts, updateContacts, deleteContacts } = require('../controller/ContactController.js');
 const router = express.Router();
 
 

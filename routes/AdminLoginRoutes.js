@@ -1,7 +1,7 @@
 // routes/adminRoutes.js
 const express = require("express");
-const protect = require("../middleware/authMiddleWare");
-const { registerAdmin, loginAdmin, fetchAdminLogin, updateAdminLogin, deleteAdminLogin } = require("../controller/AdminLoginController");
+const protect = require("../middleware/authMiddleware.js");
+const { registerAdmin, loginAdmin, fetchAdminLogin, updateAdminLogin, deleteAdminLogin } = require("../controller/AdminLoginController.js");
 const router = express.Router();
 
 
